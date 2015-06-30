@@ -222,9 +222,9 @@ private void addTGACanvas(String url) {
               buffer[i] = (byte)u8array.get(i);
             }
 
-            PixelImage image = new PixelImage(ImageType.TGA, buffer, 0, PixelFormat.ABGR);
+            PixelImage image = new ImageReader.read(ImageType.TGA, PixelFormat.ABGR, buffer, 0);
 
-            Canvas canvas = createImageCanvas(pixels, width, height);
+            Canvas canvas = createImageCanvas(image);
             panel.add(canvas);
           }
           catch(Exception e) {
@@ -303,9 +303,9 @@ private void addTGACanvas(String url) {
               buffer[i] = (byte)u8array.get(i);
             }
 
-            PixelImage image = new PixelImage(ImageType.TGA, buffer, 0, PixelFormat.ABGR);
+            PixelImage image = ImageReader.read(ImageType.TGA, PixelFormat.ABGR, buffer, 0);
 
-            Canvas canvas = createImageCanvas(pixels, width, height);
+            Canvas canvas = createImageCanvas(image);
 
             WebGLTexture texture = gl.createTexture();
             gl.enable(TEXTURE_2D);
