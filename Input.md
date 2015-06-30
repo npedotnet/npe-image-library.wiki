@@ -23,7 +23,7 @@ public class Test {
       fis.read(buffer);
       fis.close();
 
-      PixelImage image = ImageReader.read(ImageType.TGA, buffer, 0, PixelFormat.ARGB);
+      PixelImage image = ImageReader.read(ImageType.TGA, PixelFormat.ARGB, buffer, 0);
     }
     catch(IOException e) {
       e.printStackTrace();
@@ -88,7 +88,7 @@ try {
   fis.read(buffer);
   fis.close();
 
-  PixelImage image = ImageReader.read(ImageType.TGA, buffer, 0, PixelFormat.ABGR);
+  PixelImage image = ImageReader.read(ImageType.TGA, PixelFormat.ABGR, buffer, 0);
 
   int [] pixels = image.getPixels();
   int width = image.getWidth();
@@ -125,7 +125,7 @@ private Bitmap createTGABitmap(String path) {
     is.read(buffer);
     is.close();
 
-    PixelImage image = ImageReader.read(ImageType.TGA, buffer, 0, PixelForamt.ARGB);
+    PixelImage image = ImageReader.read(ImageType.TGA, PixelForamt.ARGB, buffer, 0);
 
     int [] pixels = image.getPixels();
     int width = image.getWidth();
@@ -156,7 +156,7 @@ public int createTGATexture(GL10 gl, String path) {
     is.read(buffer);
     is.close();
 
-    PixelImage image = ImageReader.read(ImageType.TGA, buffer, 0, PixelForamt.ABGR);
+    PixelImage image = ImageReader.read(ImageType.TGA, PixelForamt.ABGR, buffer, 0);
 
     int [] pixels = image.getPixels();
     int width = image.getWidth();
