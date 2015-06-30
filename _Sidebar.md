@@ -2,7 +2,7 @@ Menu
 
 [About](About)
 
-[Details](Details.md)
-- [DDS](Details_DDS.md)
-- [PSD](Details_PSD.md)
-- [TGA](Details_TGA.md)
+[Details](Details)
+- [DDS](Details_DDS)
+- [PSD](Details_PSD)
+- [TGA](Details_TGA)
