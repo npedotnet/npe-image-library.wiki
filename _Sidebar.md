@@ -1,6 +1,10 @@
-Menu
+[Home](Home)
 
 [About](About)
+
+[Input](Input)
+
+[Output](Output)
 
 [Details](Details)
 - [DDS](Details_DDS)

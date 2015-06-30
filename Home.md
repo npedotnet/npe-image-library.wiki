@@ -19,12 +19,3 @@ Welcome to the npe-image-library wiki!
 Released under the MIT license.
 
 https://github.com/npedotnet/npe-image-library/blob/master/LICENSE
-
-## Index
-
-[About]()
-
-[Details](Details)
-- [DDS](Details_DDS)
-- [PSD](Details_PSD)
-- [TGA](Details_TGA)
