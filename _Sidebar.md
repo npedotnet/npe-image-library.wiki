@@ -1,12 +1,12 @@
-[Home](Home.md)
+[Home](Home)
 
-[About](about.md)
+[About](about)
 
-[Input](input.md)
+[Input](input)
 
-[Output](output.md)
+[Output](output)
 
-[Details](details.md)
-- [DDS](details-dds.md)
-- [PSD](details-psd.md)
-- [TGA](details-tga.md)
+[Details](details)
+- [DDS](details-dds)
+- [PSD](details-psd)
+- [TGA](details-tga)
