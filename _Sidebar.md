@@ -2,6 +2,11 @@
 
 [About](about)
 
+[GettingStarted](getting-started)
+- [on Android](getting-started-android)
+
+[Build](build)
+
 [Input](input)
 
 [Output](output)
