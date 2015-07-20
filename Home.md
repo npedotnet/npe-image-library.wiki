@@ -2,6 +2,7 @@ Welcome to the npe-image-library wiki!
 
 ## What's new
 
+- 07/19/2015 [Build iOS Library](build#Build iOS Library) was added
 - 07/15/2015 [Build](build) was created
 - 07/10/2015 [GettingStarted on Android](getting-started-android) was created
 - 07/10/2015 [GettingStarted](getting-started) was created
@@ -20,6 +21,17 @@ Welcome to the npe-image-library wiki!
 |DDS|o|x|
 |PSD|o|x|
 |TGA|o|o|
+
+##Archives
+
+https://github.com/npedotnet/npedotnet.github.io/tree/master/archives
+
+|Platform|Library|
+|:-:|:-:|
+|all|npe-image-library-1.0.jar|
+|android|npe-image-library-android-1.0.jar|
+|gwt|npe-image-library-gwt-1.0.jar|
+|ios|npe-image-library-ios-1.0.zip|
 
 ##License
 
