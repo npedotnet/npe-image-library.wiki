@@ -4,7 +4,7 @@
 
 ### Require
 
-- JDK 8 and 7
+- JDK 8 and JDK 7
 - Android SDK
 - Apache Ant
 - GWT 2.8
@@ -43,6 +43,8 @@ build/dest/npe-image-library-gwt-1.0.jar
 - J2ObjC 1.9.7
 
 ### Edit user settings
+
+Edit user settings in build/Makefile.
 
 ```
 # User settings
