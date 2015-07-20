@@ -1,1 +1,1 @@
-Footer
+日本語のWikiは[こちら](http://3dtech.jp/wiki/npe-image-library/#!index.md)にあります。
