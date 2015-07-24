@@ -4,6 +4,8 @@
 
 [GettingStarted](getting-started)
 - [on Android](getting-started-android)
+- [on iOS](getting-started-ios)
+- [on GWT](getting-started-gwt)
 
 [Build](build)
 

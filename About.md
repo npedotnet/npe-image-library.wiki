@@ -35,3 +35,21 @@ PixelFormat format = PixelFormat.ARGB;
 
 PixelImage image = new PixelImage(pixels, width, height, format);
 ```
+
+## Package
+
+|package name|platform|
+|:-:|:-:|
+|net.npe.image|all|
+|net.npe.image.dds|all|
+|net.npe.image.psd|all|
+|net.npe.image.tga|all|
+|net.npe.image.util|all|
+|net.npe.image.util.android|Android only|
+|net.npe.image.util.gwt|GWT only|
+
+## Reference
+
+See net.npe.image package.
+
+http://npe-net.appspot.com/npesdk/doc/index.html
