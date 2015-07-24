@@ -40,7 +40,7 @@ build/dest/npe-image-library-gwt-1.0.jar
 ### Require
 
 - iOS SDK
-- J2ObjC 1.9.7
+- J2ObjC 0.9.7
 
 ### Edit user settings
 
