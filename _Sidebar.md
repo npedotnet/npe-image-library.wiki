@@ -17,3 +17,5 @@
 - [DDS](details-dds)
 - [PSD](details-psd)
 - [TGA](details-tga)
+
+[History](history)

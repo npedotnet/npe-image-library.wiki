@@ -2,13 +2,13 @@ Welcome to the npe-image-library wiki!
 
 ## What's new
 
+- 08/02/2015 Support PSD Grayscale/indexed color mode
 - 07/24/2015 [GettingStarted on GWT](getting-started-gwt) was created
 - 07/24/2015 [GettingStarted on iOS](getting-started-ios) was created
 - 07/19/2015 [Build iOS Library](build#Build iOS Library) was added
 - 07/15/2015 [Build](build) was created
-- 07/10/2015 [GettingStarted on Android](getting-started-android) was created
-- 07/10/2015 [GettingStarted](getting-started) was created
-- 06/30/2015 published npe-image-library on GitHub
+
+Please see [History](history) for more information.
 
 ##Features
 
@@ -29,7 +29,7 @@ Welcome to the npe-image-library wiki!
 https://github.com/npedotnet/npedotnet.github.io/tree/master/archives
 
 |Platform|Library|
-|:-:|:-:|
+|:--|:--|
 |all|npe-image-library-1.0.jar|
 |android|npe-image-library-android-1.0.jar|
 |gwt|npe-image-library-gwt-1.0.jar|

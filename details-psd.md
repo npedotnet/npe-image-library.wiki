@@ -2,7 +2,7 @@
 
 ## Input
 
-- Only RGB color mode support
+- Grayscale/indexed/RGB color mode support
 - Run Length Encoding support
 - Layer and Channel support
 
@@ -12,5 +12,5 @@
 
 ## Plan
 
-- Grayscale color mode support
-- Indexed color mode support
+- Grayscale color mode support (08/02/2015 supported)
+- Indexed color mode support (08/02/2015 supported)
